@@ -6,6 +6,13 @@
 <description>Global news, USA focus — a fresh update every morning.</description>
 <language>en-us</language>
 <item>
+<title>Japan on megaquake alert after 7.4 quake off Hokkaido</title>
+<link>https://cardinal-09.github.io/usamorningwire/articles/japan-megaquake-advisory.html</link>
+<guid>https://cardinal-09.github.io/usamorningwire/articles/japan-megaquake-advisory.html</guid>
+<description>A magnitude 7.4 earthquake struck off Hokkaido on Friday night — no injuries, no tsunami. Hours later Japan issued a rare week-long advisory for 182 towns: the chance of a magnitude 8 quake this week has risen from 0.1% to about 1%.</description>
+<pubDate>Sat, 19 Dec 2026 12:00:00 -0500</pubDate>
+</item>
+<item>
 <title>U.S. advances nearly $7 billion in arms sales to Israel, over Democrats' objections</title>
 <link>https://cardinal-09.github.io/usamorningwire/articles/israel-arms-sale-7-billion.html</link>
 <guid>https://cardinal-09.github.io/usamorningwire/articles/israel-arms-sale-7-billion.html</guid>
@@ -137,13 +144,6 @@
 <guid>https://cardinal-09.github.io/usamorningwire/articles/g20-summit-opens-doral.html</guid>
 <description>World leaders opened the two-day G20 summit at Trump National Doral on Monday, with trade, tariffs and AI on the agenda. The meeting that matters most comes Tuesday night: a small dinner with China's Xi Jinping, with the U.S.–China trade truce expiring January 10.</description>
 <pubDate>Mon, 14 Dec 2026 12:00:00 -0500</pubDate>
-</item>
-<item>
-<title>India and Canada clinch a trade deal — and the numbers are big</title>
-<link>https://cardinal-09.github.io/usamorningwire/articles/india-canada-trade-deal.html</link>
-<guid>https://cardinal-09.github.io/usamorningwire/articles/india-canada-trade-deal.html</guid>
-<description>Tariffs fall on 95% of trade between India and Canada under a deal concluded in Ottawa on December 12. Trade is set to more than double to C$70 billion by 2030.</description>
-<pubDate>Sun, 13 Dec 2026 12:00:00 -0500</pubDate>
 </item>
 </channel>
 </rss>
