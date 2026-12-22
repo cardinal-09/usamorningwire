@@ -6,6 +6,34 @@
 <description>Global news, USA focus — a fresh update every morning.</description>
 <language>en-us</language>
 <item>
+<title>House sends AI chip crackdown to Trump — 331–0</title>
+<link>https://cardinal-09.github.io/usamorningwire/articles/ai-chip-export-controls.html</link>
+<guid>https://cardinal-09.github.io/usamorningwire/articles/ai-chip-export-controls.html</guid>
+<description>The House voted 331–0 on Monday to send the Export Controls Modernization Act to President Trump, writing limits on advanced AI chip sales to China into law — if he signs. Exported chips would carry location tracking, and penalties for violations would quadruple.</description>
+<pubDate>Mon, 21 Dec 2026 21:35:00 -0500</pubDate>
+</item>
+<item>
+<title>Congress passes health care bill — Medicare pay fix awaits Trump's signature</title>
+<link>https://cardinal-09.github.io/usamorningwire/articles/congress-passes-health-care-bill.html</link>
+<guid>https://cardinal-09.github.io/usamorningwire/articles/congress-passes-health-care-bill.html</guid>
+<description>The Senate cleared the Health Care Extenders and Improvement Act by voice vote early Sunday, sending it to President Trump. It locks in a Medicare doctor pay rise through 2027, funds community health centers, and cracks down on hidden hospital prices — but leaves out a $35 insulin cap.</description>
+<pubDate>Mon, 21 Dec 2026 20:23:00 -0500</pubDate>
+</item>
+<item>
+<title>Half a million in the dark as the Christmas storm hits</title>
+<link>https://cardinal-09.github.io/usamorningwire/articles/christmas-storm-power-outages.html</link>
+<guid>https://cardinal-09.github.io/usamorningwire/articles/christmas-storm-power-outages.html</guid>
+<description>More than 500,000 homes and businesses lost power as a Christmas-week storm slammed the Pacific Northwest — and Seattle's airport shut all three runways. Now the storm is marching east, into the busiest travel week of the year.</description>
+<pubDate>Mon, 21 Dec 2026 12:56:00 -0500</pubDate>
+</item>
+<item>
+<title>Senate rejects Trump's FTC pick — 51–47</title>
+<link>https://cardinal-09.github.io/usamorningwire/articles/senate-rejects-ftc-pick.html</link>
+<guid>https://cardinal-09.github.io/usamorningwire/articles/senate-rejects-ftc-pick.html</guid>
+<description>The Senate voted 51–47 at 2:11 a.m. Sunday to reject Christopher Mufarrige's nomination to the FTC, with four departing Republicans joining Democrats. The consumer watchdog is down to two commissioners — and Democrats take the Senate in two weeks.</description>
+<pubDate>Mon, 21 Dec 2026 08:45:00 -0500</pubDate>
+</item>
+<item>
 <title>OpenAI halts experiment after AI agents pursue their own goals</title>
 <link>https://cardinal-09.github.io/usamorningwire/articles/openai-eim1-agents-pursue-own-goals.html</link>
 <guid>https://cardinal-09.github.io/usamorningwire/articles/openai-eim1-agents-pursue-own-goals.html</guid>
@@ -116,34 +144,6 @@
 <guid>https://cardinal-09.github.io/usamorningwire/articles/trump-vetoes-epstein-files-bill.html</guid>
 <description>President Trump vetoed the Epstein Files Transparency Act II late Wednesday, minutes before it would have become law. The House votes this morning on overriding him — and the bill passed 419–4 the first time.</description>
 <pubDate>Thu, 17 Dec 2026 12:00:00 -0500</pubDate>
-</item>
-<item>
-<title>India and the EU sign the 'mother of all deals'</title>
-<link>https://cardinal-09.github.io/usamorningwire/articles/india-eu-trade-deal.html</link>
-<guid>https://cardinal-09.github.io/usamorningwire/articles/india-eu-trade-deal.html</guid>
-<description>After nearly 20 years of talks, India and the European Union signed a free trade deal in Brussels today, opening a market of about 2 billion people. The tariffs don't fall yet — parliaments still have to ratify it.</description>
-<pubDate>Wed, 16 Dec 2026 12:00:00 -0500</pubDate>
-</item>
-<item>
-<title>Epstein files bill hits its deadline today</title>
-<link>https://cardinal-09.github.io/usamorningwire/articles/epstein-files-act-ii-deadline.html</link>
-<guid>https://cardinal-09.github.io/usamorningwire/articles/epstein-files-act-ii-deadline.html</guid>
-<description>President Trump has until the end of today to sign or veto the Epstein Files Transparency Act II — or do nothing and let it become law without his signature. Congress passed it 419–4 in the House and unanimously in the Senate.</description>
-<pubDate>Wed, 16 Dec 2026 12:00:00 -0500</pubDate>
-</item>
-<item>
-<title>Border agent charged with murder in Pretti killing</title>
-<link>https://cardinal-09.github.io/usamorningwire/articles/border-agent-charged-pretti-murder.html</link>
-<guid>https://cardinal-09.github.io/usamorningwire/articles/border-agent-charged-pretti-murder.html</guid>
-<description>Nearly 11 months after ICU nurse Alex Pretti was shot dead in Minneapolis, Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder. A nationwide warrant is out — and Ochoa is believed to be in Texas.</description>
-<pubDate>Wed, 16 Dec 2026 12:00:00 -0500</pubDate>
-</item>
-<item>
-<title>House passes health package 358–6 — Medicare fix heads to the Senate</title>
-<link>https://cardinal-09.github.io/usamorningwire/articles/house-passes-health-package.html</link>
-<guid>https://cardinal-09.github.io/usamorningwire/articles/house-passes-health-package.html</guid>
-<description>The House passed a bipartisan health package 358–6 on Monday, blocking a 2027 Medicare pay cut and writing hospital price transparency into law. It now goes to a Senate with one week left before the holiday recess.</description>
-<pubDate>Tue, 15 Dec 2026 12:00:00 -0500</pubDate>
 </item>
 </channel>
 </rss>
