@@ -6,6 +6,13 @@
     <description>Global news, USA focus — a fresh update every morning.</description>
     <language>en-us</language>
     <item>
+      <title>Clint Eastwood dies at 96 — the last cowboy rides off</title>
+      <link>https://cardinal-09.github.io/usamorningwire/articles/clint-eastwood-dies-96.html</link>
+      <description>Clint Eastwood, the laconic western hero who became one of Hollywood's most honored directors, died Tuesday at his home in Carmel, California. He was 96.</description>
+      <pubDate>Tue, 22 Dec 2026 21:04:00 -0500</pubDate>
+      <guid>https://cardinal-09.github.io/usamorningwire/articles/clint-eastwood-dies-96.html</guid>
+    </item>
+    <item>
       <title>Congress bans bets on war, terror and death</title>
       <link>https://cardinal-09.github.io/usamorningwire/articles/congress-bans-death-bets.html</link>
       <description>The House passed the DEATH BETS Act by voice vote on Monday, sending it to President Trump. The bill would bar federally regulated prediction markets from listing bets on war, terrorism, assassination or a person's death — the first standalone prediction-market law Congress has ever passed.</description>
@@ -137,13 +144,6 @@
       <guid>https://cardinal-09.github.io/usamorningwire/articles/trump-south-korea-troops-warning.html</guid>
       <description>President Trump warned South Korea's President Lee Jae Myung on Friday that U.S. troops could leave unless Seoul cuts the trade deficit and pays more for American military protection — and said he plans to meet North Korea's Kim Jong Un "sometime next year."</description>
       <pubDate>Sat, 19 Dec 2026 12:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>Congress votes to lock Chinese cars out until 2042</title>
-      <link>https://cardinal-09.github.io/usamorningwire/articles/connected-vehicle-security-act.html</link>
-      <guid>https://cardinal-09.github.io/usamorningwire/articles/connected-vehicle-security-act.html</guid>
-      <description>The House voted 405–7 on Thursday to give final approval to the Connected Vehicle Security Act, banning vehicles — and their software and hardware — tied to China, Russia, Iran and North Korea from January 1, 2027. It now waits on President Trump's signature.</description>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
